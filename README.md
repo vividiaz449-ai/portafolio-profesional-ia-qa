@@ -1,48 +1,53 @@
-# Portafolio profesional | IA conversacional, análisis funcional y QA
+# Portafolio profesional | Operación de IA conversacional y generativa
 
-Portafolio público de **Viviana Andrea Rodríguez Díaz**, profesional en publicidad con cerca de cuatro años de experiencia en administración, evolución y calidad de asistentes conversacionales desde Global HITSS para Claro Colombia.
+Soy **Viviana Andrea Rodríguez Díaz**, especialista en operación de IA conversacional y generativa, con cuatro años de experiencia en administración funcional de asistentes virtuales, gestión del conocimiento, análisis funcional, calidad de respuestas y evolución de soluciones de IA. Gestioné Claro Bot para Claro Colombia desde Global HITSS (2022–2026).
 
-**[Ver el portafolio web](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/)** · **[Descargar hoja de vida ATS (PDF)](Viviana%20Andrea%20Rodriguez%20Diaz.pdf)** · **[Probar el laboratorio QA](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/demo-descarga-factura.html)**
+**[Ver el portafolio web](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/)** · **[Descargar hoja de vida ATS actualizada (PDF)](Viviana%20Andrea%20Rodriguez%20Diaz.pdf)**
 
-## Qué encontrarás aquí
+## Experiencia profesional
+
+- Operación de IA, bases de conocimiento, intenciones, flujos conversacionales y análisis de consultas (data mining).
+- Participación en la migración Microsoft KMT/LUIS hacia Engageware/Aivo y evolución hacia IA generativa.
+- Levantamiento y priorización de requerimientos, historias de usuario y criterios de aceptación; coordinación con equipos de negocio y tecnología.
+- Mejora continua: el NPS de Claro Bot pasó de −68 a +18 (+86 puntos), primer resultado positivo en seis años de operación, gracias al trabajo conjunto de los equipos.
+- QA/UAT e incidencias como competencias complementarias de calidad y validación funcional.
+
+## Proyectos de portafolio
 
 | Caso | Tipo | Qué muestra |
 | --- | --- | --- |
-| [Evolución de Claro Bot](04_Claro_Bot_Caso_Profesional.pdf) | Experiencia profesional declarada y reconstrucción explicativa | Gestión del conocimiento, análisis funcional, evolución conversacional y QA/UAT |
+| [Evolución de Claro Bot](04_Claro_Bot_Caso_Profesional.pdf) | Experiencia profesional declarada y reconstrucción explicativa | Operación de IA, gestión del conocimiento, evolución conversacional y análisis funcional |
+| [Reciclamores](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#proyectos) | Prototipo educativo independiente | Asistente y simulador con prompts, retroalimentación, actividades y validación |
+| [CuentaClara](01_CuentaClara_Evidencias_Con_Capturas_Reales%20%281%29.pdf) | Prototipo de automatización con IA | Google Sheets → Make AI Toolkit → Outlook; revisión editorial de borradores |
 | [Factura Inteligente](02_Factura_Inteligente_Evidencias.pdf) | Propuesta funcional no implementada durante mi participación | Historias de usuario, criterios de aceptación y escenarios reconstruidos |
-| [CuentaClara](01_CuentaClara_Evidencias_Con_Capturas_Reales%20%281%29.pdf) | Ejercicio independiente de automatización | Google Sheets → Make AI Toolkit → Outlook; revisión editorial de borradores |
 | [ConversIA Lab](03_ConversIA_Lab_Evidencias.pdf) | Prototipo educativo de IA | Asistente ficticio y evaluación orientativa de dos escenarios |
-| [ConversIA QA Lab](Ficha_ConversIA_QA_Lab.pdf) | Laboratorio de QA funcional | Cinco pruebas ejecutadas, incidencia documentada, corrección y repruebas |
+| [ConversIA QA Lab](Ficha_ConversIA_QA_Lab.pdf) | Laboratorio complementario de QA funcional | Cinco pruebas ejecutadas, incidencia documentada, corrección y repruebas |
 
-### Caso práctico adicional: descarga de factura
-
-A partir de la reconstrucción funcional de una experiencia conversacional, desarrollé con apoyo de IA un **simulador ficticio de los recorridos App y Web** para diseñar, ejecutar y documentar pruebas.
+### Práctica complementaria: descarga de factura
 
 - [Ejecutar el simulador interactivo](demo-descarga-factura.html)
 - [Leer el informe QA con capturas y limitaciones](Informe_QA_Descarga_Factura_Claro_Bot_Simulador.pdf)
 - [Consultar los resultados exportados de 15 casos](Resultados_QA_Descarga_Factura_Simulada.csv)
 
-**Resultado registrado:** 15 de 15 casos aprobados en el simulador educativo. Esta cifra no equivale a validación de sistemas reales ni a cobertura exhaustiva de todas las combinaciones de escenarios. Las pruebas «Ambos» se documentaron con el alcance realmente ejecutado.
+15 de 15 casos registrados como aprobados en el simulador educativo. No equivale a validación de sistemas reales ni a cobertura exhaustiva de escenarios. Las pruebas «Ambos» se documentaron con el alcance realmente ejecutado.
+
+## Formación
+
+Profesional en Publicidad (UNITEC), Scrum Fundamentals Certified (SFC), formación complementaria en IA generativa, prompting responsable y automatización con Make. Preparación para Scrum Product Owner (SPOAC) en curso. La hoja de vida contiene el detalle de la formación.
 
 ## Transparencia y límites
 
 - La experiencia profesional en Claro Bot se describe sin publicar documentación interna ni información de clientes.
-- Las reconstrucciones de flujos, historias de usuario y pruebas no se presentan como evidencias corporativas originales.
-- Los prototipos independientes utilizan datos ficticios y pueden contener limitaciones expresamente documentadas.
-- CuentaClara entrega borradores para revisión por correo; no existe publicación automática ni un sistema de aprobación implementado.
-- El laboratorio de descarga de factura **no se conecta a Claro**. Sus credenciales y documentos son completamente ficticios.
+- Las reconstrucciones no se presentan como evidencias corporativas originales.
+- Los prototipos independientes utilizan datos ficticios y pueden contener limitaciones documentadas.
+- CuentaClara entrega borradores para revisión por correo; no existe publicación automática ni sistema de aprobación implementado.
+- El laboratorio de descarga de factura no se conecta a Claro.
 
-## Perfil y contacto
+## Contacto
 
-Áreas de interés: **operación de IA conversacional, gestión del conocimiento, análisis funcional, QA/UAT y automatización no-code**.
-
-Ubicación: Bogotá, Colombia. Interés en oportunidades remotas desde Colombia o híbridas en Bogotá.
+Bogotá, Colombia. Interés en oportunidades remotas desde Colombia o híbridas en Bogotá.
 
 - [LinkedIn](https://www.linkedin.com/in/viviana-andrea-rodr%C3%ADguez-d%C3%ADaz-015031435/)
 - Correo: vividiaz449@gmail.com
 
-## Cómo funciona esta web
-
-El portafolio está publicado mediante **GitHub Pages** y utiliza archivos HTML, CSS y JavaScript estáticos. La estructura y las demostraciones se desarrollaron con apoyo de herramientas de IA; mi enfoque profesional está en el análisis, la documentación funcional, la validación y la mejora de la experiencia, no en atribuirme desarrollo de software profesional.
-
-Para abrirlo, visita el [sitio publicado](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/). No requiere instalación.
+El portafolio se publica mediante GitHub Pages, con HTML, CSS y JavaScript estáticos desarrollados con apoyo de IA. Mi enfoque profesional es la operación de soluciones de IA, análisis y documentación funcional, gestión del conocimiento, coordinación y mejora continua, no el desarrollo de software profesional.
