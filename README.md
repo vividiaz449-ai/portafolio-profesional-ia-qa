@@ -7,19 +7,39 @@ Soy **Viviana Andrea Rodríguez Díaz**, especialista en operación de IA conver
 ## Experiencia profesional
 
 - Operación de IA, bases de conocimiento, intenciones, flujos conversacionales y análisis de consultas (data mining).
-- Participación en la migración Microsoft KMT/LUIS hacia Engageware/Aivo y evolución hacia IA generativa.
-- Levantamiento y priorización de requerimientos, historias de usuario y criterios de aceptación; coordinación con equipos de negocio y tecnología.
+- Participación en la migración Microsoft KMT/LUIS hacia Engageware/Aivo e implementación de IA generativa; creación y evolución continua del prompt conversacional a partir de data mining.
+- Liderazgo de reuniones funcionales para definir casos de uso, priorizar requerimientos y coordinar historias de usuario, criterios de aceptación y seguimiento con equipos de negocio y tecnología.
 - Mejora continua: el NPS de Claro Bot pasó de −68 a +18 (+86 puntos), primer resultado positivo en seis años de operación, gracias al trabajo conjunto de los equipos.
 - QA/UAT e incidencias como competencias complementarias de calidad y validación funcional.
 
-## Proyectos de portafolio
+## Casos de experiencia profesional
+
+### Migración de Claro Bot: Microsoft KMT/LUIS → Engageware/Aivo
+
+Participé en la migración de plataforma, gestionando la preparación, depuración, organización y validación funcional de contenidos e intenciones. Coordiné actividades de análisis y seguimiento con los equipos involucrados para apoyar la continuidad operativa y la evolución del asistente hacia capacidades de IA generativa. Mi rol fue funcional, no de desarrollo de software.
+
+[Leer el caso detallado de migración](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#migracion-plataforma) · [Documento complementario de Claro Bot](04_Claro_Bot_Caso_Profesional.pdf)
+
+### Implementación y evolución de IA generativa
+
+Participé en la implementación de IA generativa y creé el prompt conversacional, optimizándolo de forma continua conforme a las necesidades de negocio y los hallazgos del data mining. Mi ciclo de trabajo consistía en analizar consultas y patrones, priorizar mejoras, ajustar instrucciones y conocimiento y validar el comportamiento posterior de las respuestas. Continué la evolución del asistente mediante reuniones funcionales, UX Writing y seguimiento de ajustes. El prompt corporativo y los datos de conversaciones no se publican.
+
+[Leer el caso detallado de IA generativa](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#implementacion-genai)
+
+### Factura Inteligente: liderazgo funcional y seguridad de datos
+
+Lideré reuniones de definición funcional de Factura Inteligente: consulta, pago, abono y descarga de factura dentro de Claro Bot. Participé y lideré la explicación funcional de la propuesta ante el Comité de Implementación de Mejoras y Seguridad de Claro Colombia, sustentando su funcionamiento y la necesidad de proteger los datos personales de los usuarios, con el objetivo de obtener su aprobación para implementación.
+
+La propuesta fue aprobada en Colombia y remitida a México para evaluación y estimación. No fue implementada durante mi participación. No se presenta la sustentación funcional como certificación de seguridad ni como prueba de producción.
+
+[Leer el caso detallado de Factura Inteligente](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#factura-inteligente) · [Documento complementario](02_Factura_Inteligente_Evidencias.pdf)
+
+## Proyectos independientes
 
 | Caso | Tipo | Qué muestra |
 | --- | --- | --- |
-| [Evolución de Claro Bot](04_Claro_Bot_Caso_Profesional.pdf) | Experiencia profesional declarada y reconstrucción explicativa | Operación de IA, gestión del conocimiento, evolución conversacional y análisis funcional |
 | [Reciclamores](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#proyectos) | Prototipo educativo independiente | Asistente y simulador con prompts, retroalimentación, actividades y validación |
 | [CuentaClara](01_CuentaClara_Evidencias_Con_Capturas_Reales%20%281%29.pdf) | Prototipo de automatización con IA | Google Sheets → Make AI Toolkit → Outlook; revisión editorial de borradores |
-| [Factura Inteligente](02_Factura_Inteligente_Evidencias.pdf) | Propuesta funcional no implementada durante mi participación | Historias de usuario, criterios de aceptación y escenarios reconstruidos |
 | [ConversIA Lab](03_ConversIA_Lab_Evidencias.pdf) | Prototipo educativo de IA | Asistente ficticio y evaluación orientativa de dos escenarios |
 | [ConversIA QA Lab](Ficha_ConversIA_QA_Lab.pdf) | Laboratorio complementario de QA funcional | Cinco pruebas ejecutadas, incidencia documentada, corrección y repruebas |
 
