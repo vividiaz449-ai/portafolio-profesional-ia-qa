@@ -8,6 +8,7 @@ Soy **Viviana Andrea Rodríguez Díaz**, especialista en operación de IA conver
 
 - Operación de IA, bases de conocimiento, intenciones, flujos conversacionales y análisis de consultas (data mining).
 - Participación en la migración Microsoft KMT/LUIS hacia Engageware/Aivo e implementación de IA generativa; creación y evolución continua del prompt conversacional a partir de data mining.
+- Creación de agentes especializados en ChatGPT durante la administración de Claro Bot para apoyar reuniones, presentaciones, mejoras de la base de conocimiento y otras optimizaciones operativas.
 - Liderazgo de reuniones funcionales para definir casos de uso, priorizar requerimientos y coordinar historias de usuario, criterios de aceptación y seguimiento con equipos de negocio y tecnología.
 - Mejora continua: el NPS de Claro Bot pasó de −68 a +18 (+86 puntos), primer resultado positivo en seis años de operación, gracias al trabajo conjunto de los equipos.
 - QA/UAT e incidencias como competencias complementarias de calidad y validación funcional.
@@ -25,6 +26,12 @@ Participé en la migración de plataforma, gestionando la preparación, depuraci
 Participé en la implementación de IA generativa y creé el prompt conversacional, optimizándolo de forma continua conforme a las necesidades de negocio y los hallazgos del data mining. Mi ciclo de trabajo consistía en analizar consultas y patrones, priorizar mejoras, ajustar instrucciones y conocimiento y validar el comportamiento posterior de las respuestas. Continué la evolución del asistente mediante reuniones funcionales, UX Writing y seguimiento de ajustes. El prompt corporativo y los datos de conversaciones no se publican.
 
 [Leer el caso detallado de IA generativa](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#implementacion-genai)
+
+### Agentes de ChatGPT para optimizar la administración de Claro Bot
+
+Creé agentes especializados en ChatGPT para apoyar actividades recurrentes durante la administración de Claro Bot: preparación y organización de reuniones, estructuración de presentaciones, propuestas de mejora de la base de conocimiento y otras optimizaciones de la operación. El objetivo fue facilitar el trabajo operativo, reducir tareas repetitivas y apoyar la calidad de los entregables. No se presentan métricas de ahorro de tiempo sin medición documentada, ni se atribuyen integraciones autónomas no demostradas.
+
+[Leer el caso detallado de agentes de IA](https://vividiaz449-ai.github.io/portafolio-profesional-ia-qa/#agentes-chatgpt)
 
 ### Factura Inteligente: liderazgo funcional y seguridad de datos
 
